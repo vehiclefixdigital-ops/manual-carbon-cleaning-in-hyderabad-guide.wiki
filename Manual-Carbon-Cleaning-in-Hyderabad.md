@@ -1,4 +1,7 @@
 # Manual Carbon Cleaning in Hyderabad – VehicleFix
+![alt](url)
+<img width="1024" height="683" alt="image" src="https://github.com/user-attachments/assets/3e1bc61e-416d-4df3-96bc-e4f270a9aa52" />
+
 
 ## Introduction
 
